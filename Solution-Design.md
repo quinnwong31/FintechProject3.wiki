@@ -15,5 +15,7 @@
 
 # User Interface
 * View disclosure reports, history, title, pictures
+* Seller Requirements
+* Buyer Requirements
 * View personal financial statement
 * View preapproval letter
