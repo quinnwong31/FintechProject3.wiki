@@ -1,7 +1,18 @@
 Blockchain and the Real Estate Industry
 
 # The Traditional Real Estate Purchasing Process
-
+- Listing the Property
+- Seller Requirements
+- Disclosures
+-- Natural Hazards and Lead Paint
+-- Pest Report
+-- Renovations or Major/Minor Repairs
+- Negotiations
+- Qualifying Buyers
+- Escrow Period
+-- Ordering Title Report
+-- Scheduling Appraisal
+-- Conducting Property Inspection
 
 # Benefits of Blockchain and Smart Contracts in Real Estate
 - Removes Intermediaries
