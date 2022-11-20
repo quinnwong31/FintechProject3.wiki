@@ -1,5 +1,5 @@
 # Overview
-This article documents how to deploy a smart contract through Python after implementing and testing it in Remix.   Remix IDE is useful in terms of implementing and testing smart contracts, but ultimately, you will want to deploy the smart contract to a blockchain.   
+This article documents how to deploy a smart contract through Python after implementing and testing it in Remix.   Remix IDE is useful in terms of implementing and testing smart contracts, but ultimately you will want to deploy the smart contract in a production environment.  In a production application, end users will not interact with the Remix IDE.  Rather, they will use a user interface that you build specifically for your application's use cases.  
 
 There are a few ways to deploy smart contracts to blockchains, including: 
 
@@ -14,6 +14,7 @@ In this document, we will go over how to deploy a "Hello World" smart contract u
 4. Copy Bytecode into Python
 5. Deploy Smart Contract with Python
 6. Call Smart Contract from Python
+7. Piecing it all Together
 
 
 <br/><br/>
