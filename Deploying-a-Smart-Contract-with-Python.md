@@ -172,10 +172,11 @@ Greeter = web3.eth.contract(abi=abi, bytecode=bytecode)
 
 # Create smart contract
 tx_hash = Greeter.constructor().transact()
+print(tx_hash)
 
 # Get transaction receipt
 tx_receipt = web3.eth.waitForTransactionReceipt(tx_hash)
-# print(tx_receipt)
+print(tx_receipt)
 
 # Get reference to smart contract
 contract = web3.eth.contract(
@@ -186,3 +187,16 @@ contract = web3.eth.contract(
 # Call 'greet()' function
 print(contract.functions.greet().call())
 ```
+
+You can now execute this through the command line like so:   
+
+```python app.py```
+
+If all goes well, you should see something like this: 
+
+<img width="1608" alt="image" src="https://user-images.githubusercontent.com/107500431/202921976-e148daf6-dddc-4078-becf-627b82104999.png">
+
+We print out the `tx_hash` and `tx_receipt` so that explains the additional lines.  
+
+The output that we are interested in is the result of the `contract.functions.greet().call()` call, which is `Hello`.
+
