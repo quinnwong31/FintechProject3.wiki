@@ -198,5 +198,5 @@ If all goes well, you should see something like this:
 
 We print out the `tx_hash` and `tx_receipt` so that explains the additional lines.  
 
-The output that we are interested in is the result of the `contract.functions.greet().call()` call, which is `Hello`.
+The output that we are interested in is the result of the `contract.functions.greet().call()` call, which is `Hello`.  This illustrates that we can call the compiled smart contract from our Python code.
 
