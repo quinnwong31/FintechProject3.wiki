@@ -15,6 +15,8 @@ In this document, we will go over how to deploy a "Hello World" smart contract u
 5. Deploy Smart Contract with Python
 6. Call Smart Contract from Python
 
+
+<br/><br/>
 # The `Hello World` Smart Contract
 Below is the source code for a simple `Hello World` smart contract: 
 
@@ -40,6 +42,7 @@ contract Greeter {
 
 It contains a getter and setter for the greeting attribute.
 
+<br/><br/>
 # Compile Smart Contract with Remix
 Now that you have the solidity code for the smart contract, we want to either create a new smart contract or upload this one into Remix.  Your Remix IDE should now look something like this: 
 
@@ -55,7 +58,7 @@ The next step is to compile the smart contract using Remix.  This will generate 
 
 Your smart contract is now compiled.
 
-
+<br/><br/>
 # Copy ABI into your Python File
 Now that your smart contract is compiled, you need to copy the ABI and Bytecode values and put it into your Python code. 
 
@@ -88,7 +91,7 @@ To copy the ABI value, do the following:
 abi = json.loads('[{"constant":false,"inputs":[{"name":"_greeting","type":"string"}],"name":"setGreeting","outputs":[],"payable":false,"stateMutability":"nonpayable","type":"function"},{"constant":true,"inputs":[],"name":"greet","outputs":[{"name":"","type":"string"}],"payable":false,"stateMutability":"view","type":"function"},{"constant":true,"inputs":[],"name":"greeting","outputs":[{"name":"","type":"string"}],"payable":false,"stateMutability":"view","type":"function"},{"inputs":[],"payable":false,"stateMutability":"nonpayable","type":"constructor"}]');
 ``` 
 
-
+<br/><br/>
 # Copy ABI into your Python File
 Now that your smart contract is compiled, you need to copy the ABI and Bytecode values and put it into your Python code. 
 
@@ -110,6 +113,7 @@ To copy the bytecode value, do the following:
 
 You are now ready to deploy the smart contract.
 
+<br/><br/>
 # Deploying Smart Contract with Python
 To deploy the smart contract, use the `web3.eth.contract` function.   You should enter something like this in Python: 
 
@@ -136,7 +140,7 @@ contract = web3.eth.contract(
 )
 ```
 
-
+<br/><br/>
 # Calling Smart Contract from Python
 Now that you have deployed the smart contract and you have a reference to it, you can call the smart contract's functions.  Here is an example of calling the `greet()` function: 
 
@@ -144,7 +148,7 @@ Now that you have deployed the smart contract and you have a reference to it, yo
 # Call 'greet()' function
 print(contract.functions.greet().call())
 ```
-
+<br/><br/>
 # Piecing it all Together
 Here is what your entire file should look like: 
 
